@@ -47,6 +47,30 @@ The always-on-top taskbar may overlap fullscreen or modal applications in certai
 The macOS menu bar system tray icon may not always fully sync after rapid restarts.
 
 The startup sound plays when the taskbar starts, not when macOS boots.
+The Flip3D feature in the taskbar can only be used once per session.
+
+Details:
+
+The first time you click the Flip3D button after booting your system (or starting the taskbar manually), the function works as expected.
+
+If you try to use Flip3D a second time during the same session, the taskbar may crash.
+
+To use Flip3D again, you must restart the taskbar.
+
+Workaround:
+
+Ensure the taskbar is running in your startup folder so it launches automatically after reboot.
+
+After reboot, Flip3D will be available for one use per session.
+
+Status:
+
+This is a known limitation of the current Flip3D implementation and will be addressed in future updates.
+
+
+
+
+
 
 Compatibility
 
