@@ -10,7 +10,7 @@ Python
 
 PyQt6
 
-Himalest (custom window buttons)
+hammerspoon (custom window buttons)
 
 macOS system tray integration
 
